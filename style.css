@@ -1,0 +1,11 @@
+body{margin:0;font-family:Segoe UI;background:#0b1020;color:#fff;display:flex;justify-content:center;align-items:center;min-height:100vh}
+.bg{position:fixed;inset:0;background:radial-gradient(circle,#6366f1 0%,transparent 45%),radial-gradient(circle at bottom right,#06b6d4 0%,transparent 35%);z-index:-1}
+.app{width:90%;max-width:850px;background:rgba(255,255,255,.08);backdrop-filter:blur(15px);padding:25px;border-radius:20px;box-shadow:0 0 30px rgba(0,0,0,.4)}
+h1{text-align:center}.input{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:10px}
+input,button{padding:12px;border:none;border-radius:10px}
+button{background:#6366f1;color:#fff;cursor:pointer}button:hover{background:#06b6d4}
+ul{list-style:none;padding:0}.task{display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.08);margin:12px 0;padding:15px;border-radius:12px}
+.done{text-decoration:line-through;opacity:.6}
+.actions button{margin-left:5px}
+small{color:#ddd}
+@media(max-width:700px){.input{grid-template-columns:1fr}}
